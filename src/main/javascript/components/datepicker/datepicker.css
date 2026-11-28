@@ -1,0 +1,41 @@
+duet-date-picker.form-control {
+  padding: 0;
+}
+
+.duet-date {
+  height: 100%;
+}
+
+.duet-date__input-wrapper {
+  height: 100%;
+}
+
+duet-date-picker.error {
+  @apply border-red-800;
+}
+
+.duet-date__input {
+  border: none;
+  /* padding of bootstrap form-control */
+  padding: 6px 12px;
+  height: 100%;
+}
+
+.duet-date__day.datepicker-day {
+  /* override padding of .datepicker-day */
+  padding: 0;
+}
+
+.duet-date__table-header {
+  text-align: center;
+}
+
+.duet-date__day {
+  border-radius: 0;
+  width: 100%;
+}
+
+.duet-date__day:hover::before,
+.duet-date__day.is-today::before {
+  border-radius: 0;
+}

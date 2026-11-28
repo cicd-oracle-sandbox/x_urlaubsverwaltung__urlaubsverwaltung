@@ -1,0 +1,4 @@
+upstream: https://github.com/urlaubsverwaltung/urlaubsverwaltung
+commit: 1eb55fd344b009e546789be2a750a1f3007b980a
+license: Apache-2.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
